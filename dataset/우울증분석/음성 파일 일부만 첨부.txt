@@ -1,0 +1,3 @@
+로컬 환경에서 우울증 음성 파일로 모델 돌아가나 데이터 업로드시 오류 계속 발생하여 
+음성 파일 중 일부만 첨부합니다
+파일 출처: https://www.kaggle.com/datasets/mouadriali/iemocap-transcriptions-english-french
